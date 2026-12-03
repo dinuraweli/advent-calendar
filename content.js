@@ -88,6 +88,7 @@ const ENGLISH = [
   // ---------------- Second Week of Advent ----------------
   {
     date: "12-06",
+    img: "day-08.jpg",
     title: "Prepare the Way for Jesus",
     readings: "Isaiah 40:1–5, 9–11 | 2 Peter 3:8–14 | Mark 1:1–8",
     reflection: "John the Baptist calls us to prepare the way of the Lord. Preparing the way for Jesus means more than decorating our homes or getting ready for Christmas. We must also prepare our hearts. Let us remove anything that obstructs the Way to God, such as anger, selfishness, and pride. Let us use this Advent season to renew our relationship with Him and allow His presence to guide our lives.",
@@ -95,6 +96,7 @@ const ENGLISH = [
   },
   {
     date: "12-07",
+    img: "day-09.jpg",
     feast: "Memorial of St. Ambrose",
     title: "Help someone get Closer to Jesus",
     readings: "Isaiah 35:1–10 | Luke 5:17–26",
@@ -103,6 +105,7 @@ const ENGLISH = [
   },
   {
     date: "12-08",
+    img: "day-10.jpg",
     feast: "Solemnity of the Immaculate Conception of the Blessed Virgin Mary",
     title: "Say YES to God",
     readings: "Genesis 3:9–15, 20 | Ephesians 1:3–6, 11–12 | Luke 1:26–38",
@@ -111,6 +114,7 @@ const ENGLISH = [
   },
   {
     date: "12-09",
+    img: "day-11.jpg",
     title: "Find Rest in Jesus",
     readings: "Isaiah 40:25–31 | Matthew 11:28–30",
     reflection: "Jesus invites everyone tired and burdened to come to Him. We often carry worries, disappointments, and responsibilities without turning to God. Jesus reminds us that we do not have to face every difficulty alone. Prayer helps us find peace and reminds us that God never abandons us. Let us learn to depend on Him rather than trying to carry every burden by ourselves. He is always ready to listen and strengthen us.",
@@ -118,6 +122,7 @@ const ENGLISH = [
   },
   {
     date: "12-10",
+    img: "day-12.jpg",
     title: "Do Not Be Afraid to Do What Is Right",
     readings: "Isaiah 41:13–20 | Matthew 11:11–15",
     reflection: "The lord wants us to be courageous like John the Baptist. Sometimes we know what is right but hesitate to do it because we are afraid of what others may think. The prophetic role of a Christian is to stand on the right side, not the popular side. We should not allow the opinions or pressure of others to lead us away from our values. God said to Israel, “Fear not, I am the one who helps you.” God is always with us, giving us the courage to live according to His teachings.",
@@ -125,6 +130,7 @@ const ENGLISH = [
   },
   {
     date: "12-11",
+    img: "day-13.jpg",
     title: "Examine your conscience",
     readings: "Isaiah 48:17–19 | Matthew 11:16–19",
     reflection: "Jesus points out how people refuse to accept God's message because they are unwilling to change their attitudes. Sometimes we judge others too quickly and find excuses instead of correcting ourselves. True conversion begins when we honestly examine ourselves and allow God to transform our hearts. Let us not be afraid to admit our mistakes and begin again. Advent is a time to become more open to God's guidance.",
@@ -132,6 +138,7 @@ const ENGLISH = [
   },
   {
     date: "12-12",
+    img: "day-14.jpg",
     title: "Be a Messenger of Hope",
     readings: "Sirach 48:1–4, 9–11 | Matthew 17:10–13",
     reflection: "The prophet Elijah reminds us of the importance of preparing people to welcome the Lord. We too are called to prepare the way for Jesus, not only in our own lives but also in the lives of others. Through our kindness, encouragement and good example, we can help others experience God's love. Let us remember that even a small act of goodness can become a blessing to someone.",
