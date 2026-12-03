@@ -83,6 +83,59 @@ const ENGLISH = [
     reflection: "Jesus looks at the people with love and compassion and sends His disciples to help them. He reminds them to give freely what they have freely received. Everything we have is a gift from God. Our talents, time and blessings are meant to be shared with others. We are called to spread God’s love through our actions.",
     actTitle: "Become a Blessing to Someone",
     activity: "Do something good for someone today without expecting anything in return. Help someone, encourage a friend, or pray for someone in need."
+  },
+
+  // ---------------- Second Week of Advent ----------------
+  {
+    date: "12-06",
+    title: "Prepare the Way for Jesus",
+    readings: "Isaiah 40:1–5, 9–11 | 2 Peter 3:8–14 | Mark 1:1–8",
+    reflection: "John the Baptist calls us to prepare the way of the Lord. Preparing the way for Jesus means more than decorating our homes or getting ready for Christmas. We must also prepare our hearts. Let us remove anything that obstructs the Way to God, such as anger, selfishness, and pride. Let us use this Advent season to renew our relationship with Him and allow His presence to guide our lives.",
+    activity: "Identify one bad habit or attitude you need to change. Make a conscious effort today to overcome it and make room for Jesus in your heart."
+  },
+  {
+    date: "12-07",
+    feast: "Memorial of St. Ambrose",
+    title: "Help someone get Closer to Jesus",
+    readings: "Isaiah 35:1–10 | Luke 5:17–26",
+    reflection: "In today's Gospel, some people bring a paralyzed man to Jesus. Their faith and determination help him receive healing. Sometimes people around us need encouragement, support, and someone who will bring them closer to God. We do not always need to do something extraordinary to help another person. A little kindness, a listening ear, or a word of encouragement can make a big difference in someone's life. Let us become instruments of God's love to those who need us.",
+    activity: "Reach out to someone lonely, discouraged, or with difficulties. Spend some time listening to that person and offer your support."
+  },
+  {
+    date: "12-08",
+    feast: "Solemnity of the Immaculate Conception of the Blessed Virgin Mary",
+    title: "Say YES to God",
+    readings: "Genesis 3:9–15, 20 | Ephesians 1:3–6, 11–12 | Luke 1:26–38",
+    reflection: "Mary’s words, \"Let it be done to me according to your word,\" show her complete trust and willingness to follow God, though she did not fully understand His plan. Saying YES to God sometimes means putting aside our favourite plans and accepting His. Mary's example teaches us that true faith is not just about believing in God but also trusting Him through our actions. Like Mary, we are also called to say yes to God through our daily choices.",
+    activity: "Pray the full Rosary. Think of one area of your life where you find it difficult to follow God's will. Make a decision today to trust Him and do what is right."
+  },
+  {
+    date: "12-09",
+    title: "Find Rest in Jesus",
+    readings: "Isaiah 40:25–31 | Matthew 11:28–30",
+    reflection: "Jesus invites everyone tired and burdened to come to Him. We often carry worries, disappointments, and responsibilities without turning to God. Jesus reminds us that we do not have to face every difficulty alone. Prayer helps us find peace and reminds us that God never abandons us. Let us learn to depend on Him rather than trying to carry every burden by ourselves. He is always ready to listen and strengthen us.",
+    activity: "Spend at least fifteen minutes in silence with Jesus. Share your worries with Him in prayer. Experience the peace of mind that is brought to you."
+  },
+  {
+    date: "12-10",
+    title: "Do Not Be Afraid to Do What Is Right",
+    readings: "Isaiah 41:13–20 | Matthew 11:11–15",
+    reflection: "The lord wants us to be courageous like John the Baptist. Sometimes we know what is right but hesitate to do it because we are afraid of what others may think. The prophetic role of a Christian is to stand on the right side, not the popular side. We should not allow the opinions or pressure of others to lead us away from our values. God said to Israel, “Fear not, I am the one who helps you.” God is always with us, giving us the courage to live according to His teachings.",
+    activity: "Make one courageous choice today. Speak the truth, stand up for someone who is treated unfairly, or refuse to join in something you know is wrong."
+  },
+  {
+    date: "12-11",
+    title: "Examine your conscience",
+    readings: "Isaiah 48:17–19 | Matthew 11:16–19",
+    reflection: "Jesus points out how people refuse to accept God's message because they are unwilling to change their attitudes. Sometimes we judge others too quickly and find excuses instead of correcting ourselves. True conversion begins when we honestly examine ourselves and allow God to transform our hearts. Let us not be afraid to admit our mistakes and begin again. Advent is a time to become more open to God's guidance.",
+    activity: "Take a moment to examine yourself. Identify one mistake you have made and take a practical step to correct it. If necessary, say sorry to someone."
+  },
+  {
+    date: "12-12",
+    title: "Be a Messenger of Hope",
+    readings: "Sirach 48:1–4, 9–11 | Matthew 17:10–13",
+    reflection: "The prophet Elijah reminds us of the importance of preparing people to welcome the Lord. We too are called to prepare the way for Jesus, not only in our own lives but also in the lives of others. Through our kindness, encouragement and good example, we can help others experience God's love. Let us remember that even a small act of goodness can become a blessing to someone.",
+    activity: "Do something that brings joy and hope to another person. Give someone a sincere compliment, encourage a person who is discouraged, or help someone without expecting anything in return."
   }
 ];
 
@@ -145,6 +198,59 @@ const SINHALA = [
     reflection: "ජේසුස් වහන්සේ ජනතාව දෙස ප්‍රේමයෙන් හා අනුකම්පාවෙන් බලා, ඔවුන්ට උපකාර කිරීම සඳහා තම ශ්‍රාවකයන් යැවූ සේක. තමන්ට නොමිලේ ලැබුණු දේ නොමිලේම ලබා දෙන ලෙස උන්වහන්සේ ඔවුන්ට උපදෙස් දුන් සේක. අප සතු සියල්ල දෙවියන් වහන්සේගෙන් ලැබුණු තිළිණයන්ය. අපගේ දක්ෂතා, කාලය සහ අපට ලැබී ඇති ආශීර්වාද අන් අය සමඟ බෙදාගැනීමට අපි කැඳවනු ලැබ සිටිමු. අපගේ වචනවලින් පමණක් නොව, අපගේ ක්‍රියාවන් තුළින් ද දෙවියන් වහන්සේගේ ප්‍රේමය අන් අය වෙත ගෙන යමු.",
     actTitle: "කෙනෙකුට ආශීර්වාදයක් වන්න",
     activity: "කිසිදු ප්‍රතිලාභයක් බලාපොරොත්තු නොවී අද කෙනෙකු වෙනුවෙන් යහපත් දෙයක් කරන්න. අවශ්‍ය කෙනෙකුට උපකාර කරන්න, මිතුරෙකු දිරිමත් කරන්න, නැතහොත් යම් අවශ්‍යතාවක සිටින කෙනෙකු වෙනුවෙන් යාච්ඤා කරන්න."
+  },
+
+  // ---------------- ආගමන සමය දෙවන සතිය ----------------
+  {
+    date: "12-06",
+    title: "ජේසුස් වහන්සේට මඟ සූදානම් කරමු",
+    readings: "යෙසායා 40:1–5, 9–11 | 2 පේදුරු 3:8–14 | මාක් 1:1–8",
+    reflection: "ස්වාමීන් වහන්සේට මඟ සූදානම් කරන ලෙස ස්නාවක ජුවාම් තුමා අපට ආරාධනා කරයි. ජේසුස් වහන්සේට මඟ සූදානම් කිරීම යනු අපගේ නිවෙස් අලංකාර කිරීමෙන් හෝ නත්තලට සූදානම් වීමෙන් පමණක් සීමා නොවේ. ඒ සඳහා අපගේ හදවත් ද සූදානම් කරගත යුතුය. දෙවියන් වහන්සේ වෙත යන අපගේ ගමනට බාධා වන කෝපය, ආත්මාර්ථකාමීත්වය සහ අහංකාරය වැනි දේවල් අපගේ ජීවිතවලින් ඉවත් කරමු. මෙම ආගමන සමය තුළ දෙවියන් වහන්සේ සමඟ ඇති අපගේ සම්බන්ධතාව අලුත් කරගනිමින්, උන්වහන්සේගේ මඟපෙන්වීම අනුව ජීවත් වීමට අදිටන් කරගනිමු.",
+    activity: "ඔබ වෙනස් කරගත යුතු එක් නරක පුරුද්දක් හෝ ආකල්පයක් හඳුනාගන්න. එය ජය ගැනීමට අද දවස පුරාම දැනුවත්ව උත්සාහ කරන්න. එමඟින් ඔබේ හදවත තුළ ජේසුස් වහන්සේට ඉඩක් සලසා දෙන්න."
+  },
+  {
+    date: "12-07",
+    feast: "ශු. අම්බ්‍රෝස් මුනිඳුන්ගේ මංගල්‍ය අනුස්මරණය",
+    title: "අන් අයව ජේසුස් වහන්සේ වෙත ළං කරමු",
+    readings: "යෙසායා 35:1–10 | ලූක් 5:17–26",
+    reflection: "අද සුබ අස්නේ අපට හමුවන්නේ අංශභාග රෝගියෙකු ජේසුස් වහන්සේ වෙත රැගෙන එන පිරිසකි. ඔවුන්ගේ විශ්වාසයත් උත්සාහයත් නිසා එම රෝගියාට සුවය ලැබේ. අප අවට සිටින ඇතැම් අයට දිරිගැන්වීම, සහයෝගය සහ දෙවියන් වහන්සේ වෙත ළං වීමට උපකාර කරන කෙනෙකුගේ අවශ්‍යතාව තිබේ. තවත් කෙනෙකුට උපකාර කිරීම සඳහා අප සෑම විටම විශාල දෙයක් කළ යුතු නැත. පුංචි කරුණාවක්, සවන් දීමට ලබා දෙන මොහොතක් හෝ දිරිගන්වන වචනයක් වුවද කෙනෙකුගේ ජීවිතයට විශාල වෙනසක් ඇති කළ හැකිය. අප තුළින් දෙවියන් වහන්සේගේ ප්‍රේමය අන් අයට අත්දකින්නට ඉඩ සලසමු.",
+    activity: "තනිකමෙන් සිටින, අධෛර්යයට පත්ව සිටින හෝ යම් දුෂ්කරතාවකට මුහුණ දෙන කෙනෙකු සමඟ සම්බන්ධ වන්න. ඔහුට හෝ ඇයට සවන් දීමටත්, අවශ්‍ය සහයෝගය ලබා දීමටත් කාලය වෙන් කරන්න."
+  },
+  {
+    date: "12-08",
+    feast: "නිර්මල පිළිසිඳීමේ මංගල්‍යය",
+    title: "දෙවියන් වහන්සේට 'එසේය' කියමු",
+    readings: "උත්පත්ති 3:9–15, 20 | එපීස 1:3–6, 11–12 | ලූක් 1:26–38",
+    reflection: "\"ඔබ වහන්සේගේ වචනය පරිදි මට සිදු වේවා\" යන මරියතුමියගේ වචන තුළින් දෙවියන් වහන්සේ කෙරෙහි වූ ඇගේ පූර්ණ විශ්වාසයත්, උන්වහන්සේගේ කැමැත්තට අවනත වීමට තිබූ සූදානමත් අපට පැහැදිලි වේ. දෙවියන් වහන්සේගේ සැලැස්ම සම්පූර්ණයෙන් වටහා නොගත්තද ඇය එය විශ්වාසයෙන් පිළිගත්තාය. ඇතැම් අවස්ථාවලදී දෙවියන් වහන්සේට 'එසේය' කීම යනු අපගේම කැමැත්ත සහ සැලසුම් පසෙක තබා උන්වහන්සේගේ කැමැත්ත පිළිගැනීමයි. සැබෑ ඇදහිල්ල යනු දෙවියන් වහන්සේ විශ්වාස කිරීම පමණක් නොව, අපගේ ක්‍රියාවන් තුළින් ද එම විශ්වාසය ප්‍රකාශ කිරීම බව මරියතුමියගේ ආදර්ශය අපට උගන්වයි. එතුමිය මෙන් අපගේ දෛනික ජීවිතයේ තීරණ තුළින් දෙවියන් වහන්සේට 'එසේය' කියන්නට අපි ද උත්සාහ කරමු.",
+    activity: "සම්පූර්ණ ජපමාලය උච්චාරණය කරන්න. දෙවියන් වහන්සේගේ කැමැත්ත අනුව ජීවත් වීමට ඔබට අපහසුතාවක් දැනෙන ඔබේ ජීවිතයේ එක් අංශයක් ගැන සිතා බලන්න. එහිදී දෙවියන් වහන්සේ කෙරෙහි විශ්වාසය තබමින් නිවැරදි දේ කිරීමට අද අධිෂ්ඨාන කරගන්න."
+  },
+  {
+    date: "12-09",
+    title: "ජේසුස් වහන්සේ තුළ සැනසීම ලබමු",
+    readings: "යෙසායා 40:25–31 | මතෙව් 11:28–30",
+    reflection: "වෙහෙසට පත්ව සිටින සහ බර උසුලන සියල්ලන්ට තමන් වෙත පැමිණෙන ලෙස ජේසුස් වහන්සේ ආරාධනා කරයි. අප බොහෝ විට අපගේ කනස්සල්ල, කලකිරීම් සහ වගකීම් දෙවියන් වහන්සේ වෙත භාර නොදී තනිවම දරාගැනීමට උත්සාහ කරන්නෙමු. නමුත් සෑම දුෂ්කරතාවකටම අප තනිවම මුහුණ දිය යුතු නැති බව ජේසුස් වහන්සේ අපට සිහිපත් කර දෙයි. යාච්ඤාව තුළින් අපට සිතේ සැනසීම ලබාගත හැකි අතර, දෙවියන් වහන්සේ කිසිවිටෙක අප අත් නොහරින බව ද සිහිපත් වේ. අපගේ සියලු බර තනිවම දරාගැනීමට උත්සාහ කරනවා වෙනුවට ඒවා දෙවියන් වහන්සේට භාර දීමට ඉගෙන ගනිමු. අපට සවන් දීමටත්, ශක්තිය ලබා දීමටත් උන්වහන්සේ සැමවිටම සූදානම්ව සිටින සේක.",
+    activity: "අවම වශයෙන් විනාඩි පහළොවක් ජේසුස් වහන්සේ ඉදිරියේ නිහඬව ගත කරන්න. ඔබගේ සියලු කනස්සල්ල හා ගැටලු යාච්ඤාවෙන් උන්වහන්සේට පවසන්න. උන්වහන්සේ තුළින් ලැබෙන සිතේ සැනසීම අත්දකින්න."
+  },
+  {
+    date: "12-10",
+    title: "නිවැරදි දේ කිරීමට බිය නොවෙමු",
+    readings: "යෙසායා 41:13–20 | මතෙව් 11:11–15",
+    reflection: "ස්නාවක ජුවාම් තුමා මෙන් ධෛර්යවත්ව ජීවත් වීමට ස්වාමීන් වහන්සේ අපට ආරාධනා කරයි. ඇතැම් අවස්ථාවලදී නිවැරදි දේ කුමක්දැයි අප දැන සිටියත්, අන් අය අප ගැන කුමක් සිතයිද යන බිය නිසා එය කිරීමට පසුබට වෙමු. කිතුනුවකු ලෙස අප සතු අනාවැකිමය වගකීම වන්නේ ජනප්‍රිය මතය සමඟ නොව, සත්‍යය සහ යුක්තිය සමඟ සිටීමයි. අන් අයගේ අදහස්වලට හෝ බලපෑම්වලට අපගේ වටිනාකම් සහ විශ්වාසයන් වෙනස් කිරීමට ඉඩ නොදිය යුතුය. \"බිය නොවන්න, මම ඔබට උපකාර කරන තැනැත්තා වෙමි\" යනුවෙන් දෙවියන් වහන්සේ ඊශ්‍රායෙල් ජනතාවට පොරොන්දු වූ සේක. උන්වහන්සේගේ ඉගැන්වීම් අනුව ජීවත් වීමට අවශ්‍ය ධෛර්යය දෙවියන් වහන්සේ අපට ලබා දෙන සේක.",
+    activity: "අද දවසේ එක් ධෛර්යසම්පන්න තීරණයක් ගන්න. සත්‍යය පවසන්න, අසාධාරණයට ලක්වන කෙනෙකු වෙනුවෙන් පෙනී සිටින්න, නැතහොත් වැරදි බව දන්නා දෙයකට හවුල් වීම ප්‍රතික්ෂේප කරන්න."
+  },
+  {
+    date: "12-11",
+    title: "අපගේ හෘද සාක්ෂිය විමසා බලමු",
+    readings: "යෙසායා 48:17–19 | මතෙව් 11:16–19",
+    reflection: "දෙවියන් වහන්සේගේ පණිවිඩය පිළිගැනීමට මිනිසුන් අකමැති වූයේ ඔවුන්ගේ ආකල්ප වෙනස් කරගැනීමට තිබූ අකමැත්ත නිසා බව ජේසුස් වහන්සේ අද අපට පෙන්වා දෙයි. ඇතැම් අවස්ථාවලදී අපි අන් අයව ඉක්මනින් විනිශ්චය කරන අතර, අපගේම වැරදි නිවැරදි කරගැනීම වෙනුවට ඒවාට නිදහසට කරුණු සොයමු. සැබෑ සිත් හැරීම ආරම්භ වන්නේ අප අප ගැන අවංකව විමසා බලා, අපගේ හදවත් වෙනස් කිරීමට දෙවියන් වහන්සේට ඉඩ දීමෙනි. අපගේ වැරදි පිළිගෙන නැවතත් අලුතින් ආරම්භ කිරීමට බිය නොවෙමු. දෙවියන් වහන්සේගේ මඟපෙන්වීමට වඩාත් විවෘත වීමට මෙම ආගමන සමය අපට ලැබෙන වටිනා අවස්ථාවකි.",
+    activity: "මොහොතක් නිහඬව ගත කරමින් ඔබ ගැන අවංකව විමසා බලන්න. ඔබ අතින් සිදු වූ එක් වරදක් හඳුනාගෙන එය නිවැරදි කිරීමට ප්‍රායෝගික පියවරක් ගන්න. අවශ්‍ය නම්, ඔබ අතින් වරදක් වූ කෙනෙකුගෙන් සමාව ඉල්ලන්න."
+  },
+  {
+    date: "12-12",
+    title: "බලාපොරොත්තුවේ පණිවිඩකරුවෙකු වෙමු",
+    readings: "සිරාක් 48:1–4, 9–11 | මතෙව් 17:10–13",
+    reflection: "එලියා දිවැසිවරයාගේ ජීවිතය තුළින් ස්වාමීන් වහන්සේගේ පැමිණීම සඳහා ජනතාව සූදානම් කිරීමේ වැදගත්කම අපට සිහිපත් කර දෙයි. අප ද කැඳවනු ලබන්නේ අපගේ ජීවිත පමණක් නොව, අන් අයගේ ජීවිත ද ජේසුස් වහන්සේ පිළිගැනීමට සූදානම් කිරීම සඳහාය. අපගේ කරුණාවන්තකම, දිරිගැන්වීම සහ යහපත් ආදර්ශය තුළින් අන් අයට දෙවියන් වහන්සේගේ ප්‍රේමය අත්දැකීමට උපකාර කළ හැකිය. අප කරන කුඩා යහපත් ක්‍රියාවක් වුවද තවත් කෙනෙකුගේ ජීවිතයට ආශීර්වාදයක් විය හැකි බව අමතක නොකරමු.",
+    activity: "තවත් කෙනෙකුගේ ජීවිතයට සතුටක් සහ බලාපොරොත්තුවක් ගෙන දෙන යමක් කරන්න. කෙනෙකුට අවංක ප්‍රශංසාවක් කරන්න, අධෛර්යයට පත්ව සිටින කෙනෙකුට දිරිගැන්වීමේ වචනයක් පවසන්න, නැතහොත් කිසිදු ප්‍රතිලාභයක් බලාපොරොත්තු නොවී කෙනෙකුට උපකාර කරන්න."
   }
 ];
 
