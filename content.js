@@ -148,6 +148,7 @@ const ENGLISH = [
   // ---------------- Third Week of Advent ----------------
   {
     date: "12-13",
+    img: "day-15.jpg",
     title: "Be a Witness to the Light",
     readings: "John 1:6–8, 19–28",
     reflection: "John the Baptist reminds us that he was not the light but came to bear witness to the light. He did not seek attention or recognition for himself. His mission was to help others recognize Jesus. We too are called to be witnesses to Christ. We do not need to preach great sermons or perform extraordinary things. Our kindness, honesty, forgiveness and love can help others experience Jesus.",
@@ -155,6 +156,7 @@ const ENGLISH = [
   },
   {
     date: "12-14",
+    img: "day-16.jpg",
     title: "Be Humble Enough to Listen",
     readings: "Matthew 21:23–27",
     reflection: "The chief priests and elders question Jesus about His authority. However, their questions reveal that they are more concerned about protecting their positions than discovering the truth. Sometimes we behave in the same way. We are quick to question others, defend ourselves and prove that we are right. But genuine faith requires humility and an open heart.",
@@ -162,6 +164,7 @@ const ENGLISH = [
   },
   {
     date: "12-15",
+    img: "day-17.jpg",
     title: "Actions Speak Louder Than Words",
     readings: "Matthew 21:28–32",
     reflection: "Jesus tells the parable of two sons. One initially refuses to obey his father's request but later changes his mind and goes to work. The other promises to go but does not fulfil his promise. Jesus teaches us that what matters is not merely what we say but what we actually do. It is easy to promise to pray, help others, forgive or change our behaviour. But Christianity must be demonstrated through our daily actions.",
@@ -169,6 +172,7 @@ const ENGLISH = [
   },
   {
     date: "12-16",
+    img: "day-18.jpg",
     title: "Recognize Jesus Through His Works",
     readings: "Luke 7:18–23",
     reflection: "John the Baptist sends his disciples to ask Jesus whether He is the expected Messiah. Jesus responds by pointing towards the wonderful things happening through His ministry: the sick are healed, the blind see, and the poor receive good news. Jesus does not simply explain who He is; He demonstrates His identity through His actions. We too must recognise Jesus through the goodness happening around us. More importantly, we must become people through whom others experience His love.",
@@ -176,6 +180,7 @@ const ENGLISH = [
   },
   {
     date: "12-17",
+    img: "day-19.jpg",
     title: "Everyone Has a Place in God's Plan",
     readings: "Matthew 1:1–17",
     reflection: "Today's Gospel presents the genealogy of Jesus. At first, this long list of names may seem uninteresting. However, it reminds us that Jesus entered human history through generations of ordinary people, with different backgrounds and experiences. God works through human lives and generations to fulfil His plan. No person's life is meaningless, and nobody is beyond the reach of God's grace. We should never underestimate the importance of our own lives or the contribution we can make to God's plan.",
@@ -183,6 +188,7 @@ const ENGLISH = [
   },
   {
     date: "12-18",
+    img: "day-20.jpg",
     title: "Trust God's Plan",
     readings: "Matthew 1:18–25",
     reflection: "Joseph discovers that Mary is expecting a child. Although he does not fully understand what is happening, he chooses to listen to God's message through the angel and accepts his responsibility. Joseph teaches us an important lesson about faith. We do not always understand everything that happens in our lives. Sometimes God's plan may be different from what we expect. Faith means trusting God even when we cannot see the whole picture.",
@@ -190,6 +196,7 @@ const ENGLISH = [
   },
   {
     date: "12-19",
+    img: "day-21.jpg",
     title: "Nothing Is Impossible for God",
     readings: "Luke 1:5–25",
     reflection: "Today's Gospel tells us about Zechariah and Elizabeth. They had waited a long time for a child, and their situation seemed impossible. Yet God had not forgotten them. The angel announces the birth of John the Baptist, who will prepare the way for the Lord. This reminds us that God's plans unfold in His own time. We should never lose hope simply because our prayers have not yet been answered. Like Zechariah and Elizabeth, we are invited to remain faithful and trust in God's promises.",
