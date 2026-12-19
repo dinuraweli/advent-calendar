@@ -206,6 +206,7 @@ const ENGLISH = [
   // ---------------- Fourth Week of Advent + Christmas Day ----------------
   {
     date: "12-20",
+    img: "day-22.jpg",
     title: "Say Yes to God's Plan",
     readings: "2 Samuel 7:1–5, 8b–12, 14a, 16 | Luke 1:26–38",
     reflection: "God promises David that his kingdom will endure, and this promise finds its fulfilment in Jesus, the Son of God, who comes into the world through Mary. While David desires to build a house for God, God reveals His greater plan. Mary becomes the humble dwelling place of God's Son through her willingness to say yes. Both readings remind us that God's plans are greater than our own. Like Mary, we may not understand everything God asks of us, but we are invited to trust Him and surrender ourselves to His will.",
@@ -213,6 +214,7 @@ const ENGLISH = [
   },
   {
     date: "12-21",
+    img: "day-23.jpg",
     title: "Bring Jesus to Others",
     readings: "Song of Songs 2:8–14 (or Zephaniah 3:14–18a) | Luke 1:39–45",
     reflection: "The First Reading speaks of the arrival of the beloved, bringing joy and new life. Similarly, the Gospel describes Mary setting out in haste to visit Elizabeth after receiving the good news from the angel. Her visit brings joy, and Elizabeth recognizes the presence of the Lord. Both readings remind us that God's presence brings happiness, hope and renewal. When we welcome Jesus into our hearts, we are called to share His love with others. Our faith should not remain a personal experience but should become a source of joy and encouragement to those around us.",
@@ -220,6 +222,7 @@ const ENGLISH = [
   },
   {
     date: "12-22",
+    img: "day-24.jpg",
     title: "A Heart Filled with Gratitude",
     readings: "1 Samuel 1:24–28 | Luke 1:46–56",
     reflection: "The First Reading presents Hannah bringing her long-awaited son Samuel to the house of the Lord, fulfilling the promise she had made to God. In the Gospel, Mary sings the Magnificat, praising God for His goodness and faithfulness. Both women demonstrate deep gratitude and trust in God. They remind us that everything we receive is a gift, and that our blessings should lead us closer to Him. In a world where people often compare themselves with others and constantly desire more, we are invited to develop grateful and humble hearts.",
@@ -228,6 +231,7 @@ const ENGLISH = [
   },
   {
     date: "12-23",
+    img: "day-25.jpg",
     title: "Prepare the Way for the Lord",
     readings: "Malachi 3:1–4, 23–24 | Luke 1:57–66",
     reflection: "The prophet Malachi speaks about the messenger who will prepare the way for the Lord. This promise finds its fulfilment in the birth of John the Baptist, who will prepare the people to receive Jesus. The birth of John is a sign that God is faithful to His promises and is actively working among His people. Both readings remind us that welcoming Christ requires preparation. Just as John was born with a special mission to prepare others for Jesus, we too are called to prepare our hearts and help others encounter Christ through our lives.",
@@ -235,6 +239,7 @@ const ENGLISH = [
   },
   {
     date: "12-24",
+    img: "day-26.jpg",
     title: "Welcome the Light of Christ",
     readings: "2 Samuel 7:1–5, 8b–12, 14a, 16 | Luke 1:67–79",
     reflection: "In the First Reading, God promises David that his kingdom will endure and that his descendants will have a special place in His plan of salvation. In the Gospel, Zechariah praises God for fulfilling His promises and announces that the rising Sun from on high will visit His people. This promise is fulfilled in Jesus, who comes to bring light to those living in darkness. As we prepare to celebrate Christmas, we are reminded that Jesus must be more than a guest in our celebrations. His light should transform our attitudes, relationships and actions.",
@@ -242,6 +247,7 @@ const ENGLISH = [
   },
   {
     date: "12-25",
+    img: "day-27.jpg",
     title: "Be the Light of Christ to Others",
     readings: "Isaiah 52:7–10 | Hebrews 1:1–6 | John 1:1–18",
     reflection: "The Gospel reminds us that Jesus, the Light of the World, came to live among us. The First Reading proclaims the good news of God's salvation, while the Second Reading reminds us that God speaks to us through His Son. Christmas is not merely about celebrating with food, decorations and gifts; it is about allowing Jesus to bring light into our lives. In our Sri Lankan society, where many families struggle with financial difficulties, uncertainty, loneliness and the challenges of daily life, we are called to become signs of hope to one another. The true spirit of Christmas is seen when we share, forgive, care and stand beside those who are struggling.",
